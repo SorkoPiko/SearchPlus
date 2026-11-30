@@ -208,8 +208,8 @@ class $modify(SPLevelSearchLayer, LevelSearchLayer) {
         updateQuery(getSearchObject(SearchType::MostLiked, ""));
     }
 
-    void onSuggested(CCObject*) {
-        updateQuery(getSearchObject(SearchType::Sent, ""));
+    void onHyped(CCObject*) {
+        updateQuery(getSearchObject(SearchType::Hyped, ""));
     }
 
     void onTrending(CCObject*) {
@@ -234,10 +234,6 @@ class $modify(SPLevelSearchLayer, LevelSearchLayer) {
 
     void onFollowed(CCObject*) {
         updateQuery(getSearchObject(SearchType::Followed, ""));
-    }
-
-    void onStarAward(CCObject*) {
-        updateQuery(getSearchObject(SearchType::StarAward, ""));
     }
 
     void textChanged(CCTextInputNode* node) {

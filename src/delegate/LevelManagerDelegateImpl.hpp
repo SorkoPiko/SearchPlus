@@ -26,7 +26,7 @@ class LevelManagerDelegateImpl : public LevelManagerDelegate {
         loadLevelsFailed(key);
     }
 
-    void setupPageInfo(const gd::string info, const char* key) override {
+    void setupPageInfo(const std::string info, const char* key) override {
         if (pageInfoCallback) pageInfoCallback(info, key);
     }
 
